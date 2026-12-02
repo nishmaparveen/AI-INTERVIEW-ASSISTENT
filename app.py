@@ -7,7 +7,7 @@ st.caption("Created by- Nishma parveen M")
 
 role=st.selectbox("job role",
                   ["Python Developer","Java Developer","Data Analyst","Full stack developer"])
-Key=st.secrets["GROO_API_KEY"]
+Key=st.secrets["GROQ_API_KEY"]
 clienr=Groo(api_key=key)
 
 promt="Generate 5 interview questions for the role of"+role
