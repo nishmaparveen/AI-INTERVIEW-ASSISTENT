@@ -26,7 +26,7 @@ if st.button("Generate response"):
     }
   ],
     temperature=0.7,
-    max_count=1000)
+    max_tokens=1000)
   
   output=response.choice[0].message.content
   st.write(output)
