@@ -5,7 +5,7 @@ st.set_page_config(page_title="ai_interview_assist")
 st.title("AI-INTERVIEW ASSISTANT")
 st.caption("Created by- Nishma parveen M")
 
-role=st.selection("job role",
+role=st.selectbox("job role",
                   ["Python Developer","Java Developer","Data Analyst","Full stack developer"])
 Key=st.secrets("GROO_API_KEY")
 clienr=Groo(api_key=key)
